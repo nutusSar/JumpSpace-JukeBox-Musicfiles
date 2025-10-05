@@ -27,9 +27,8 @@ If you are a rights holder and wish for any content to be removed, please contac
 
 ---
 
-## 🧰 Technical Notes
-- Files are in **Wwise .wem** format (can be played using [vgmstream](https://github.com/vgmstream/vgmstream)
-- Extracted from Wwise soundbanks used in the Unity build of *JumpSpace*
+## Jamming
+- Files are in **Wwise .wem** format (can be played using [vgmstream](https://github.com/vgmstream/vgmstream) or [vgstream-web](https://katiefrogs.github.io/vgmstream-web/))
  
 ## JumpSpace-JukeBox-Musicfiles
   - **Main Theme**: (multiple versions)
